@@ -26,7 +26,6 @@ class MyApp extends StatelessWidget {
       child: MaterialApp(
         title: 'متجر الأزياء',
         theme: ThemeData(
-          // ✅ استخدم MaterialColor (Colors.pink)
           primarySwatch: Colors.pink,
           primaryColor: Colors.pink,
           colorScheme: ColorScheme.fromSwatch().copyWith(
@@ -57,8 +56,8 @@ class MyApp extends StatelessWidget {
         debugShowCheckedModeBanner: false,
         initialRoute: '/',
         routes: {
-          '/': (context) =>  HomeScreen(),
-          '/categories': (context) =>  CategoriesScreen(),
+          '/': (context) => const HomeScreen(),
+          '/categories': (context) => const CategoriesScreen(),
           '/cart': (context) => const CartScreen(),
           '/favorites': (context) => const FavoritesScreen(),
         },
